@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**MarshJuniper310/MarshJuniper310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **MarshJuniper310**, a software engineer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me anything about code
+- 🐛 Bug hunter by night
+- 👯 Looking to collaborate on open source
+- 🌟 Open source enthusiast
+- 🔭 Currently working on personal side projects
+
+## Tech
+
+`tmux` `TypeScript` `Haskell` `Gin`
+
+---
+
+_Naps are productive._
